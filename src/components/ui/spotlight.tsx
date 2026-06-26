@@ -1,4 +1,7 @@
-import React from "react"
+import { SplineScene } from "@/components/ui/splite";
+import { Card } from "@/components/ui/card";
+import { Spotlight } from "@/components/ui/spotlight";
+import { FaGithub, FaLinkedin, FaEnvelope, FaWhatsapp } from "react-icons/fa";
 import { cn } from "@/lib/utils"
 
 interface SpotlightProps {
